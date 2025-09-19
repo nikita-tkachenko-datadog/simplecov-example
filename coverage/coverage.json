@@ -1,0 +1,59 @@
+{
+  "timestamp": 1758290470,
+  "command_name": "Unit Tests",
+  "files": [
+    {
+      "filename": "/Users/nikita.tkachenko/Downloads/sample_project/lib/processor.rb",
+      "covered_percent": 100.0,
+      "coverage": {
+        "lines": [
+          1,
+          null,
+          1,
+          null,
+          1,
+          4,
+          null,
+          4,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "covered_strength": 2.2,
+      "covered_lines": 5,
+      "lines_of_code": 5
+    },
+    {
+      "filename": "/Users/nikita.tkachenko/Downloads/sample_project/lib/processorCopy.rb",
+      "covered_percent": 0.0,
+      "coverage": {
+        "lines": [
+          0,
+          null,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "covered_strength": 0.0,
+      "covered_lines": 0,
+      "lines_of_code": 10
+    }
+  ],
+  "metrics": {
+    "covered_percent": 33.333333333333336,
+    "covered_strength": 0.7333333333333333,
+    "covered_lines": 5,
+    "total_lines": 15
+  }
+}

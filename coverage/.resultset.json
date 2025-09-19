@@ -1,0 +1,40 @@
+{
+  "Unit Tests": {
+    "coverage": {
+      "/Users/nikita.tkachenko/Downloads/sample_project/lib/processor.rb": {
+        "lines": [
+          1,
+          null,
+          1,
+          null,
+          1,
+          4,
+          null,
+          4,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/nikita.tkachenko/Downloads/sample_project/lib/processorCopy.rb": {
+        "lines": [
+          0,
+          null,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      }
+    },
+    "timestamp": 1758290470
+  }
+}
